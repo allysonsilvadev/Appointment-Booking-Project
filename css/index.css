@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e0f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Caixa Principal (cartão) */
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h2{
+    color: #005088;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #005088;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+p {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Estrutura do formulário*/
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+/*Efeito Foca no campo*/
+input:focus {
+    border-color: #005088;
+    outline: none;
+}
+
+button[type="submit"] {
+    background-color: #005088;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    margin-top: 10px;
+}
+
+
+/*Efeito ao passar o mouse*/
+button[type="submit"]:hover {
+    background-color: #003e6b;
+    transform: scale(1.02);
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #005088;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.link-btn:hover {
+    color: #003e6b;
+}

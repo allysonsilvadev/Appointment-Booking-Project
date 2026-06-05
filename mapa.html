@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolher Local</title>
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/agendamento.css">
+    <link rel="stylesheet" href="css/mapa.css">
+    
+</head>
+
+<body>
+    <header class="cabecalho-agendamento">
+        <a href="agendamento.html" class="btn-voltar">← Voltar para Especialidades</a>
+        <h2 class="titulo-header">Escolher Unidade</h2>
+        <div class="espacador-invisivel"></div>
+    </header>
+
+    <main class="container-agendamento container-fluido">
+
+        <nav class="stepper" aria-label="Progresso do agendamento">
+            <div class="step concluido">
+                <div class="circulo">✓</div>
+                <span>Especialidade</span>
+            </div>
+            <div class="linha linha-preenchida"></div>
+            <div class="step ativo">
+                <div class="circulo">2</div>
+                <span>Localização / Clínica</span>
+            </div>
+            <div class="linha"></div>
+            <div class="step">
+                <div class="circulo">3</div>
+                <span>Data e Hora</span>
+            </div>
+        </nav>
+
+        <div class="layout-mapa">
+
+            <aside class="sidebar-clinicas">
+                <div class="cabecalho-sidebar">
+                    <h3>Unidades Disponíveis</h3>
+                    <p>Mostrando clínicas para: <strong id="filtro-especialidade"
+                            style="color: var(--azul-primario);">Carregando...</strong></p>
+                </div>
+
+                <div id="lista-clinicas" class="lista-clinicas">
+                    <p class="texto-carregando">Buscando unidades na região de Curitiba...</p>
+                </div>
+
+                <div class="rodape-sidebar">
+                    <button id="btn-confirmar-local" class="btn-proximo" disabled>Confirmar Localização →</button>
+                </div>
+            </aside>
+
+            <section class="area-do-mapa">
+                <div id="mapa-container"></div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="https://api.tomtom.com/maps-sdk-for-web/cdn/6.x/6.25.0/maps/maps-web.min.js"></script>
+
+    <script src="JS/mapa.js"></script>
+</body>
+
+</html>

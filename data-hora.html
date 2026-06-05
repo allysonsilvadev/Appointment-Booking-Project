@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data e Hora</title>
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/agendamento.css">
+    <link rel="stylesheet" href="css/data-hora.css">
+</head>
+
+<body>
+
+    <header class="cabecalho-agendamento">
+        <a href="mapa.html" class="btn-voltar">← Voltar para Mapa</a>
+        <h2 class="titulo-header">Escolher Data e Horário</h2>
+        <div class="espacador-invisivel"></div>
+    </header>
+
+    <main class="container-agendamento container-fluido">
+
+        <nav class="stepper">
+            <div class="step concluido">
+                <div class="circulo">✓</div>
+                <span>Especialidade</span>
+            </div>
+            <div class="linha linha-preenchida"></div>
+            <div class="step concluido">
+                <div class="circulo">✓</div>
+                <span>Profissional / Clínica</span>
+            </div>
+            <div class="linha linha-preenchida"></div>
+            <div class="step ativo">
+                <div class="circulo">3</div>
+                <span>Data e Hora</span>
+            </div>
+        </nav>
+
+        <div class="layout-data-hora">
+
+            <aside class="resumo-lateral">
+                <h3>Resumo do Agendamento</h3>
+                <div class="item-resumo">
+                    <span>Especialidade:</span>
+                    <strong id="resumo-especialidade">Carregando...</strong>
+                </div>
+                <div class="item-resumo">
+                    <span>Unidade:</span>
+                    <strong id="resumo-clinica">Carregando...</strong>
+                </div>
+            </aside>
+
+            <section class="area-selecao">
+
+                <div class="grupo-input">
+                    <label for="data-consulta">1. Escolha a Data:</label>
+                    <input type="date" id="data-consulta" class="input-data" required>
+                </div>
+
+                <div class="grupo-input mt-4">
+                    <label>2. Horários Disponíveis:</label>
+                    <div id="grade-horarios" class="grade-horarios desativado">
+                        <button class="btn-horario">08:00</button>
+                        <button class="btn-horario">09:30</button>
+                        <button class="btn-horario">10:00</button>
+                        <button class="btn-horario">13:30</button>
+                        <button class="btn-horario">15:00</button>
+                        <button class="btn-horario">16:30</button>
+                    </div>
+                    <p id="aviso-data" class="texto-dica">Por favor, selecione uma data primeiro.</p>
+                </div>
+
+                <div class="rodape-confirmacao">
+                    <button id="btn-finalizar" class="btn-proximo" disabled>Confirmar Agendamento ✓</button>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <script src="JS/data-hora.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* O :root é onde guardamos as cores do projeto. Funciona como uma paleta de cores. */
+
+:root {
+    --azul-primario: #1a56db; 
+    --azul-escuro: #1e40af;
+    --azul-claro: #eff6ff;
+    --texto-escuro: #1f2937;
+    --texto-cinza: #6b7280;
+    --fundo-pagina: #f8fafc;
+    --borda-cinza: #e5e7eb;
+}
+
+body {
+    background-color: var(--fundo-pagina);
+    color: var(--texto-escuro);
+}
+
+.cabecalho {
+    background-color: var(--azul-primario);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icone-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px; 
+    height: 54px;
+    background-color: white;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.logo-area h1 {
+    font-size: 20px;
+}
+
+.logo-area p {
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.usuario-area {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-sair {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse no botão sair */
+.btn-sair:hover {
+    background-color: white;
+    color: var(--azul-primario);
+}
+
+/* A "caixa invisível" que segura todo o resto no meio da tela*/
+.container-painel {
+    max-width: 1100px;
+    margin: 40px auto; /* O 'auto' nas laterais garante que fique centralizado na tela */
+    padding: 0 20px;
+}
+
+/* Baner agendamento */
+.banner-agendamento {
+    background-color: var(--azul-primario);
+    color: white;
+    border-radius: 15px; 
+    padding: 50px 40px;
+    margin-bottom: 30px; 
+    box-shadow: 0 4px 15px rgba(26, 86, 219, 0.2); /* Sombra azulada suave */
+}
+
+.banner-conteudo h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.banner-conteudo p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: var(--azul-claro); /* Usa o azul bem clarinho para não ofuscar o título */
+}
+
+/* O Botão de Agendar Consulta */
+.btn-primario {
+    background-color: var(--azul-escuro); 
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-flex; 
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.btn-primario:hover {
+    background-color: #152d89; 
+    transform: translateY(-2px); /* Efeito de o botão "levantar" um pouco quando passa o mouse */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.layout-duas-colunas {
+    display: grid;
+    /* A primeira coluna cresce 1.5x mais que a segunda */
+    grid-template-columns: 1.5fr 1fr; 
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.titulo-secao {
+    font-size: 22px;
+    color: var(--azul-escuro);
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--borda-cinza); 
+    padding-bottom: 10px;
+}
+
+/* Próximas consultas (Estilo Cartão Flutuante) */
+.cartao-consulta {
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    border-left: 6px solid var(--azul-primario);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Efeito ao passar o mouse no cartão: ele desliza para a direita */
+.cartao-consulta:hover {
+    transform: translateX(8px); 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.cartao-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Badges (Etiquetas de Especialidade) */
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.badge-nutricao { background-color: #dcfce7; color: #166534; } 
+.badge-fisioterapia { background-color: #fee2e2; color: #991b1b; } 
+
+.nome-profissional {
+    font-size: 20px;
+    color: var(--texto-escuro);
+}
+
+.cartao-rodape {
+    display: flex;
+    gap: 20px;
+    font-size: 14px;
+    color: var(--texto-cinza);
+    background-color: var(--fundo-pagina);
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-link-cancelar {
+    background: none;
+    border: none;
+    color: #ef4444; 
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+.btn-link-cancelar:hover { 
+    opacity: 0.7;
+}
+
+/* Histórico (Efeito Timeline / Linha do Tempo) */
+.caixa-historico {
+    border-left: 3px solid var(--borda-cinza); /* A linha contínua da timeline */
+    padding-left: 30px;
+    margin-left: 10px;
+}
+
+.item-historico {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+/* O "Ponto" na linha do tempo */
+.item-historico::before {
+    content: '';
+    position: absolute;
+    left: -38px; /* Empurra a bolinha exatamente para cima da linha cinza */
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--azul-primario);
+    border: 3px solid white;
+    box-shadow: 0 0 0 1px var(--borda-cinza);
+}
+
+.info-historico h4 {
+    font-size: 16px;
+    color: var(--texto-escuro);
+    margin-bottom: 4px;
+}
+
+.info-historico p {
+    font-size: 14px;
+    color: var(--texto-cinza);
+}
+
+.data-historico {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--azul-primario);
+    background-color: var(--azul-claro);
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+/*ESPECIALIDADES*/
+.secao-especialidades {
+    margin-bottom: 40px;
+}
+
+.titulo-secao-simples {
+    font-size: 20px;
+    color: var(--texto-escuro);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* O container que segura os cartões lado a lado */
+.carrossel-especialidades {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-top: 10px;
+    padding-bottom: 15px; 
+}
+
+
+.carrossel-especialidades::-webkit-scrollbar {
+    height: 6px;
+}
+.carrossel-especialidades::-webkit-scrollbar-thumb {
+    background-color: var(--borda-cinza);
+    border-radius: 10px;
+}
+
+/* O formato base da caixinha */
+.cartao-especialidade {
+    background-color: white;
+    min-width: 160px; 
+    padding: 25px 15px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    
+    /* A borda nasce cinza bem clarinha, quase invisível */
+    border: 2px solid var(--borda-cinza);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    
+    cursor: default;
+    
+    transition: all 0.3s ease;
+}
+
+/* Efeito de Contorno Azul*/
+.cartao-especialidade:hover {
+    /* A borda "acende" para o azul primário do site */
+    border-color: var(--azul-primario);
+    box-shadow: 0 8px 16px rgba(26, 86, 219, 0.1);
+    /* Levanta a caixinha para destacar */
+    transform: translateY(-4px);
+}
+
+/* O círculo em volta do ícone */
+.icone-especialidade {
+    color: var(--azul-primario); 
+    
+    font-size: 30px;
+    background-color: var(--fundo-pagina);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%; /* Faz um círculo perfeito */
+    transition: background-color 0.3s ease;
+}
+
+/* Quando o mouse passa na caixa, o círculo do ícone fica azul claro */
+.cartao-especialidade:hover .icone-especialidade {
+    background-color: var(--azul-claro);
+}
+
+.texto-especialidade {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--texto-escuro);
+    text-align: center;
+}

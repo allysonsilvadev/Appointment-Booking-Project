@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Saúde+ | Acesso</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="box-login" class="form-section">
+            <h2>Clínica de Saúde</h2>
+            <h3>Acesso Paciente</h3>
+
+            <form id="loginForm">
+                <label for="login-email">E-mail:</label>
+                <input type="email" id="login-email" required placeholder="Digite seu e-mail">
+
+                <label for="login-senha">Senha:</label>
+                <input type="password" id="login-senha" required placeholder="Digite sua senha">
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <p>Novo paciente? <button type="button" id="btn-ir-cadastro" class="link-btn">Cadastre-se aqui</button></p>
+        </div>
+
+        <div id="box-cadastro" class="form-section" style="display: none;">
+            <h2>Cadastro de Paciente</h2>
+
+            <form id="cadastroForm">
+                <label for="cad-nome">Nome Completo:</label>
+                <input type="text" id="cad-nome" required placeholder="Seu nome completo">
+
+                <label for="cad-email">E-mail:</label>
+                <input type="email" id="cad-email" required placeholder="Seu melhor e-mail">
+
+                <label for="cad-senha">Senha:</label>
+                <input type="password" id="cad-senha" required placeholder="Crie uma senha forte">
+
+                <button type="submit">Criar Conta</button>
+            </form>
+
+            <p>Já tem conta? <button type="button" id="btn-ir-login" class="link-btn">Faça login</button></p>
+        </div>
+
+    </div>
+
+    </div>
+
+    <script src="JS/index.js"></script>
+</body>
+
+</html>

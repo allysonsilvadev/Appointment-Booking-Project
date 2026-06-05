@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Consulta</title>
+    <link rel="stylesheet" href="css/painel.css">
+    <link rel="stylesheet" href="css/agendamento.css">
+</head>
+
+<body>
+
+    <header class="cabecalho-agendamento">
+        <a href="painel.html" class="btn-voltar">← Voltar</a>
+        <h2 class="titulo-header">Agendar Consulta</h2>
+        <div class="espacador-invisivel"></div>
+    </header>
+
+    <main class="container-agendamento">
+
+        <nav class="stepper" aria-label="Progresso do agendamento">
+            <div class="step ativo">
+                <div class="circulo">1</div>
+                <span>Especialidade</span>
+            </div>
+            <div class="linha"></div>
+            <div class="step">
+                <div class="circulo">2</div>
+                <span>Localização / Clínica</span>
+            </div>
+            <div class="linha"></div>
+            <div class="step">
+                <div class="circulo">3</div>
+                <span>Data e Hora</span>
+            </div>
+        </nav>
+
+        <section class="conteudo-etapa">
+            <div class="cabecalho-etapa">
+                <h3>Escolha a especialidade</h3>
+                <p>Selecione a área de atendimento que você precisa</p>
+            </div>
+
+            <div class="grid-selecao">
+
+                <button class="cartao-opcao" data-especialidade="Nutrição">
+                    <div class="icone-opcao icone-verde">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z" />
+                            <path d="M10 2c1 .5 2 2 2 5" />
+                        </svg>
+                    </div>
+                    <div class="info-opcao">
+                        <h4>Nutrição</h4>
+                        <span>Profissionais disponíveis</span>
+                    </div>
+                </button>
+
+                <button class="cartao-opcao" data-especialidade="Fisioterapia">
+                    <div class="icone-opcao icone-azul">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </div>
+                    <div class="info-opcao">
+                        <h4>Fisioterapia</h4>
+                        <span>Profissionais disponíveis</span>
+                    </div>
+                </button>
+
+                <button class="cartao-opcao" data-especialidade="Terapia Ocupacional">
+                    <div class="icone-opcao icone-preto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="info-opcao">
+                        <h4>Terapia Ocupacional</h4>
+                        <span>Profissionais disponíveis</span>
+                    </div>
+                </button>
+
+                <button class="cartao-opcao" data-especialidade="Fonoaudiologia">
+                    <div class="icone-opcao icone-roxo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <div class="info-opcao">
+                        <h4>Fonoaudiologia</h4>
+                        <span>Profissionais disponíveis</span>
+                    </div>
+                </button>
+
+                <button class="cartao-opcao" data-especialidade="Neurologia">
+                    <div class="icone-opcao icone-preto">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                            <path
+                                d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                            <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+                        </svg>
+                    </div>
+                    <div class="info-opcao">
+                        <h4>Neurologia</h4>
+                        <span>Profissionais disponíveis</span>
+                    </div>
+                </button>
+
+            </div>
+
+            <div class="rodape-etapa">
+                <button id="btn-proximo" class="btn-proximo" disabled>Próximo Passo →</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="JS/agendamento.js"></script>
+</body>
+
+</html>

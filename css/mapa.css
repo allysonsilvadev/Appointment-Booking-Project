@@ -1,0 +1,131 @@
+.container-fluido {
+    max-width: 1200px; /* Um pouco mais largo que o painel para acomodar o mapa */
+}
+
+.layout-mapa {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 30px;
+    height: 600px; /* Altura fixa para o mapa não sumir */
+    margin-bottom: 50px;
+}
+
+/* Barra Lateral*/
+.sidebar-clinicas {
+    background-color: white;
+    border: 1px solid var(--borda-cinza);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.cabecalho-sidebar {
+    padding: 20px;
+    border-bottom: 1px solid var(--borda-cinza);
+    background-color: var(--fundo-pagina);
+}
+
+.cabecalho-sidebar h3 {
+    font-size: 18px;
+    color: var(--texto-escuro);
+    margin-bottom: 5px;
+}
+
+.cabecalho-sidebar p {
+    font-size: 14px;
+}
+
+/* Lista de clínicas (Com rolagem independente) */
+.lista-clinicas {
+    flex: 1; 
+    overflow-y: auto; /* Cria uma barra de rolagem só para a lista */
+    padding: 15px;
+}
+
+.texto-carregando {
+    text-align: center;
+    color: var(--texto-cinza);
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* O design de cada clínica na lista */
+.cartao-clinica {
+    border: 1px solid var(--borda-cinza);
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.cartao-clinica:hover {
+    border-color: var(--azul-primario);
+    background-color: var(--azul-claro);
+    transform: translateX(4px);
+}
+
+/* Quando o usuário clica na clínica */
+.cartao-clinica.selecionado {
+    border-color: var(--azul-primario);
+    background-color: var(--azul-claro);
+    box-shadow: 0 0 0 2px rgba(26, 86, 219, 0.2); /* Borda "brilhante" azul */
+}
+
+.cartao-clinica h4 {
+    font-size: 16px;
+    color: var(--texto-escuro);
+    margin-bottom: 6px;
+}
+
+.cartao-clinica p {
+    font-size: 13px;
+    color: var(--texto-cinza);
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.badge-disponibilidade {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* Rodapé (Botão de confirmar) */
+.rodape-sidebar {
+    padding: 20px;
+    border-top: 1px solid var(--borda-cinza);
+    background-color: white;
+}
+
+.rodape-sidebar .btn-proximo {
+    width: 100%; /* Faz o botão esticar de ponta a ponta na barra lateral */
+}
+
+/* Área do mapa */
+.area-do-mapa {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--borda-cinza);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+
+    position: relative;
+}
+
+
+#mapa-container {
+    /*  Força o mapa a grudar nas 4 pontas da caixa mãe */
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}

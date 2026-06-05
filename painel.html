@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Paciente</title>
+    <link rel="stylesheet" href="css/painel.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo-area">
+            <span class="icone-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--azul-primario, #1a56db)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+            </span>
+            <div>
+                <h1>Clínica Saúde+</h1>
+                <p>Área do Paciente</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="usuario-area">
+            <span id="nome-usuario-header">Ola, Paciente</span>
+            <button id="btn-sair" class="btn-sair">Sair</button>
+        </div>
+    </header>
+
+    <main class="container-painel">
+
+        <section class="banner-agendamento">
+            <div class="banner-conteudo">
+                <h2>Bem-vindo de volta!</h2>
+                <p>Agende sua próxima consulta de forma rápida e prática</p>
+
+                <button id="btn-novo-agendamento" class="btn-primario">
+                    <span class="icone-btn">📅</span> Agendar Nova Consulta
+                </button>
+            </div>
+        </section>
+
+        <div class="layout-duas-colunas">
+
+            <section class="secao-consultas">
+                <h3 class="titulo-secao">📅 Próximas Consultas</h3>
+
+                <div class="cartao-consulta">
+                    <div class="cartao-cabecalho">
+                        <span class="badge badge-nutricao">Nutrição</span>
+                        <button class="btn-link-cancelar">Cancelar</button>
+                    </div>
+                    <h4 class="nome-profissional">Dra. Maria Santos</h4>
+                    <div class="cartao-rodape">
+                        <span>📅 15/04/2026</span>
+                        <span>🕒 14:30</span>
+                    </div>
+                </div>
+
+                <div class="cartao-consulta">
+                    <div class="cartao-cabecalho">
+                        <span class="badge badge-fisioterapia">Fisioterapia</span>
+                        <button class="btn-link-cancelar">Cancelar</button>
+                    </div>
+                    <h4 class="nome-profissional">Dr. João Silva</h4>
+                    <div class="cartao-rodape">
+                        <span>📅 18/04/2026</span>
+                        <span>🕒 10:00</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="secao-historico">
+                <h3 class="titulo-secao">🕒 Histórico</h3>
+
+                <div class="caixa-historico">
+                    <div class="item-historico">
+                        <div class="info-historico">
+                            <h4>Neurologia</h4>
+                            <p>Dr. Carlos Oliveira</p>
+                        </div>
+                        <span class="data-historico">05/04/2026</span>
+                    </div>
+
+                    <div class="item-historico">
+                        <div class="info-historico">
+                            <h4>Fonoaudiologia</h4>
+                            <p>Dra. Ana Costa</p>
+                        </div>
+                        <span class="data-historico">28/03/2026</span>
+                    </div>
+
+                    <div class="item-historico">
+                        <div class="info-historico">
+                            <h4>Nutrição</h4>
+                            <p>Dra. Maria Santos</p>
+                        </div>
+                        <span class="data-historico">15/03/2026</span>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <section class="secao-especialidades">
+            <h3 class="titulo-secao-simples">Nossas Especialidades</h3>
+
+            <div class="carrossel-especialidades">
+
+                <div class="cartao-especialidade">
+                    <span class="icone-especialidade">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z" />
+                            <path d="M10 2c1 .5 2 2 2 5" />
+                        </svg>
+                    </span>
+                    <span class="texto-especialidade">Nutrição</span>
+                </div>
+
+                <div class="cartao-especialidade">
+                    <span class="icone-especialidade">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                    </span>
+                    <span class="texto-especialidade">Fisioterapia</span>
+                </div>
+
+                <div class="cartao-especialidade">
+                    <span class="icone-especialidade">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
+                            <path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
+                            <path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
+                            <path d="M6 14v-2a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0" />
+                            <path d="M18 11a4 4 0 0 1 4 4v2.5a5.5 5.5 0 0 1-5.5 5.5h-5.5a5.5 5.5 0 0 1-5.5-5.5V14" />
+                        </svg>
+                    </span>
+                    <span class="texto-especialidade">Terapia Ocupacional</span>
+                </div>
+
+                <div class="cartao-especialidade">
+                    <span class="icone-especialidade">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+                        </svg>
+                    </span>
+                    <span class="texto-especialidade">Fonoaudiologia</span>
+                </div>
+
+                <div class="cartao-especialidade">
+                    <span class="icone-especialidade">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" />
+                            <path
+                                d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" />
+                            <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4" />
+                        </svg>
+                    </span>
+                    <span class="texto-especialidade">Neurologia</span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="JS/painel.js"></script>
+</body>
+
+</html>
